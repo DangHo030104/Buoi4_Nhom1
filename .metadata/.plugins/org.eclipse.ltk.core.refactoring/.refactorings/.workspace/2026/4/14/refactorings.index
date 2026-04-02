@@ -1,0 +1,5 @@
+1775092989650	Delete resource 'TEST_UART/Core/Src/main.c'
+1775092994792	Delete resource 'TEST_UART/Core/Src/stm32f4xx_hal_msp.c'
+1775092998163	Delete resource 'TEST_UART/Core/Src/stm32f4xx_it.c'
+1775093098995	Delete resource 'TEST_UART/Core/Inc/main.h'
+1775093101927	Delete resource 'TEST_UART/Core/Inc/stm32f4xx_it.h'
